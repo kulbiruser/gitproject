@@ -6,6 +6,9 @@ export default function Home() {
     <h1 className="text-3xl font-bold underline text-center">
       Hello world!
     </h1>
+    <h2 className="text-3xl font-bold underline text-center">
+      Hello India!
+    </h2>
     
     </>
   );
